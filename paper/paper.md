@@ -475,17 +475,19 @@ with pattern α. ∎
 
 ### A.4 The outer resolved-face crown
 
-*Remark.* The broader carrier companion line proves the following
+*Remark.* The companion crown note [15] proves the following
 resolved-face crown fact: before adjoining any resolved constant, the
 R-valued restrictions of G on Rⁿ are exactly the P-equivariant maps
-h : Rⁿ → R, and their count is 2^{2^{n−1}}. In the present paper we use only
-the qualitative boundary consequence that the zero-constant outer fragment
+h : Rⁿ → R (equivalently, the self-dual Boolean functions of the face),
+and their count is 2^{2^{n−1}}. In the present paper we use only the
+qualitative boundary consequence that the zero-constant outer fragment
 remains inside the P-equivariant crown.
 
 ### A.5 One resolved constant completes the outer fragment
 
-*Remark.* The same companion line also proves that adjoining one resolved
-constant completes the outer resolved-face fragment to all maps Rⁿ → R. The
+*Remark.* The same companion note [15] also proves that adjoining one
+resolved constant completes the outer resolved-face fragment to all maps
+Rⁿ → R. The
 present paper uses only the resulting outer zero/one accessibility contrast,
 not the full theorem-proof package itself. This binary outer boundary is kept
 only as context around the finer exact theorem ν(f) = dec(f).
@@ -1026,6 +1028,10 @@ exact-cost appendix shorter.
     negations in circuits for systems of multi-valued functions.* Discrete
     Mathematics and Applications, 2017. doi:10.1515/dma-2017-0030.
     (Preliminary version: arXiv:1510.05942.)
+15. Won Chul Yang. *The Resolved-Face Crown of the Dual-Rail Carrier:
+    Self-Dual Completeness, the Exact Count, and One-Constant Completion.*
+    Public edition v1.0, 2026. DOI: 10.5281/zenodo.21866741.
+    https://github.com/ycmath/dual-rail-crown
 
 ---
 

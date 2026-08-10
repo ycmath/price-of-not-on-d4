@@ -72,6 +72,9 @@ lake build
   its cohomological address and mechanizes the nested χ_σ-tower:
   https://github.com/ycmath/cohomological-price-of-not
   (DOI: 10.5281/zenodo.21775055)
+- *The Resolved-Face Crown of the Dual-Rail Carrier* — the crown facts of
+  Appendix A.4–A.5, proved in full:
+  https://github.com/ycmath/dual-rail-crown (DOI: 10.5281/zenodo.21866741)
 - *Finite-Energy Epistemic Logic with Conservative Pointed Extension and
   Negation Geometry* — Paper I; companion release:
   https://github.com/ycmath/finite-energy-epistemic-logic
