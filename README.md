@@ -4,6 +4,8 @@
 
 DOI: [10.5281/zenodo.21800033](https://doi.org/10.5281/zenodo.21800033)
 
+Part of the [Dual-Rail Carrier Program](https://github.com/ycmath/dual-rail-carrier-program) &mdash; the series hub (map, citation DAG, DOIs, release standards).
+
 The exact price of negation on the resolved face of the four-state dual-rail
 carrier D4: for every nonconstant `f : Rⁿ → R` on the resolved face
 `R = {FAL, TRU}`,
