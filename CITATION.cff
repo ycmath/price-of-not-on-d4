@@ -4,8 +4,8 @@ authors:
   - family-names: Yang
     given-names: Won Chul
 title: "The Price of NOT on D4"
-version: v1.0.4
-date-released: 2026-08-05
+version: v1.0.6
+date-released: 2026-08-10
 doi: 10.5281/zenodo.21800033
 license: Apache-2.0
 repository-code: "https://github.com/ycmath/price-of-not-on-d4"

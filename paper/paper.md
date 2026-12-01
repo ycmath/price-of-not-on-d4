@@ -986,7 +986,7 @@ exact-cost appendix shorter.
 ## References
 
 1. Won Chul Yang. *The cohomological price of NOT.* Zenodo, 2026.
-   DOI: 10.5281/zenodo.21775055. (Companion note; cites the present paper as
+   DOI: 10.5281/zenodo.21774597. (Companion note; cites the present paper as
    [10] and mechanizes the nested tower used in Appendix D's Lean artifact.)
 2. A. A. Markov. *On the inversion complexity of a system of functions.*
    J. ACM 5(4), 331–334, 1958. (Russian original: Doklady AN SSSR 116(6),

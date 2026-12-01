@@ -73,7 +73,7 @@ lake build
 - *The cohomological price of NOT* — the companion note that places dec in
   its cohomological address and mechanizes the nested χ_σ-tower:
   https://github.com/ycmath/cohomological-price-of-not
-  (DOI: 10.5281/zenodo.21775055)
+  (DOI: 10.5281/zenodo.21774597)
 - *The Resolved-Face Crown of the Dual-Rail Carrier* — the crown facts of
   Appendix A.4–A.5, proved in full:
   https://github.com/ycmath/dual-rail-crown (DOI: 10.5281/zenodo.21866741)
